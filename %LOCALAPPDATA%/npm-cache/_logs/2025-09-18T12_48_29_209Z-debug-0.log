@@ -1,0 +1,39 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.17.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Krishna jadhav\Desktop\Git\Learning\.npmrc
+5 silly config load:file:C:\Users\Krishna jadhav\.npmrc
+6 silly config load:file:C:\Users\Krishna jadhav\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm create vite@latest
+8 verbose argv "create" "vite@latest"
+9 verbose logfile logs-max:10 dir:C:\Users\Krishna jadhav\Desktop\Git\Learning\%LOCALAPPDATA%\npm-cache\_logs\2025-09-18T12_48_29_209Z-
+10 verbose logfile C:\Users\Krishna jadhav\Desktop\Git\Learning\%LOCALAPPDATA%\npm-cache\_logs\2025-09-18T12_48_29_209Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+14 http fetch GET 200 https://registry.npmjs.org/create-vite 436ms (cache miss)
+15 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+16 silly idealTree buildDeps
+17 silly fetch manifest create-vite@7.1.2
+18 silly packumentCache full:https://registry.npmjs.org/create-vite cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/create-vite 178ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/create-vite set size:undefined disposed:false
+21 silly placeDep ROOT create-vite@7.1.2 OK for:  want: 7.1.2
+22 warn EBADENGINE Unsupported engine {
+22 warn EBADENGINE   package: 'create-vite@7.1.2',
+22 warn EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+22 warn EBADENGINE   current: { node: 'v20.17.0', npm: '10.8.2' }
+22 warn EBADENGINE }
+23 silly reify moves {}
+24 silly audit bulk request { 'create-vite': [ '7.1.2' ] }
+25 silly tarball no local data for create-vite@https://registry.npmjs.org/create-vite/-/create-vite-7.1.2.tgz. Extracting by manifest.
+26 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 328ms
+27 silly audit report {}
+28 http fetch GET 200 https://registry.npmjs.org/create-vite/-/create-vite-7.1.2.tgz 628ms (cache miss)
+29 verbose cwd C:\Users\Krishna jadhav\Desktop\Git\Learning
+30 verbose os Windows_NT 10.0.22621
+31 verbose node v20.17.0
+32 verbose npm  v10.8.2
+33 verbose exit 0
+34 info ok
