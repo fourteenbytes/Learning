@@ -1,0 +1,73 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.17.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Krishna jadhav\Desktop\Git\Learning\.npmrc
+5 silly config load:file:C:\Users\Krishna jadhav\.npmrc
+6 silly config load:file:C:\Users\Krishna jadhav\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm create vite@latest
+8 verbose argv "create" "vite@latest"
+9 verbose logfile logs-max:10 dir:C:\Users\Krishna jadhav\Desktop\Git\Learning\%LOCALAPPDATA%\npm-cache\_logs\2025-09-23T17_23_16_646Z-
+10 verbose logfile C:\Users\Krishna jadhav\Desktop\Git\Learning\%LOCALAPPDATA%\npm-cache\_logs\2025-09-23T17_23_16_646Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+14 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+15 http fetch GET 200 https://registry.npmjs.org/create-vite 298ms (cache updated)
+16 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+17 silly idealTree buildDeps
+18 silly fetch manifest create-vite@8.0.1
+19 silly packumentCache full:https://registry.npmjs.org/create-vite cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/create-vite 245ms (cache updated)
+21 silly packumentCache full:https://registry.npmjs.org/create-vite set size:undefined disposed:false
+22 silly placeDep ROOT create-vite@8.0.1 REPLACE for:  want: 8.0.1
+23 warn EBADENGINE Unsupported engine {
+23 warn EBADENGINE   package: 'create-vite@8.0.1',
+23 warn EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+23 warn EBADENGINE   current: { node: 'v20.17.0', npm: '10.8.2' }
+23 warn EBADENGINE }
+24 silly reify mark retired [
+24 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\create-vite',
+24 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\create-vite',
+24 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\create-vite.cmd',
+24 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\create-vite.ps1',
+24 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\cva',
+24 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\cva.cmd',
+24 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\cva.ps1'
+24 silly reify ]
+25 silly reify moves {
+25 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\create-vite': 'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.create-vite-pS0LNy67',
+25 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\create-vite': 'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\.create-vite-ZTvcNMB5',
+25 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\create-vite.cmd': 'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\.create-vite.cmd-5n2a7Vpu',
+25 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\create-vite.ps1': 'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\.create-vite.ps1-TNHrTScI',
+25 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\cva': 'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\.cva-KmX0h5zo',
+25 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\cva.cmd': 'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\.cva.cmd-C88ofLNB',
+25 silly reify   'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\cva.ps1': 'C:\\Users\\Krishna jadhav\\Desktop\\Git\\Learning\\%LOCALAPPDATA%\\npm-cache\\_npx\\1415fee72ff6294b\\node_modules\\.bin\\.cva.ps1-T5LjxYyN'
+25 silly reify }
+26 silly audit bulk request { 'create-vite': [ '8.0.1' ] }
+27 silly tarball no local data for create-vite@https://registry.npmjs.org/create-vite/-/create-vite-8.0.1.tgz. Extracting by manifest.
+28 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 339ms
+29 silly audit report {}
+30 http fetch GET 200 https://registry.npmjs.org/create-vite/-/create-vite-8.0.1.tgz 707ms (cache miss)
+31 verbose stack Error: command failed
+31 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:22:22)
+31 verbose stack     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+31 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+31 verbose stack     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:77:13)
+31 verbose stack     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+31 verbose stack     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\libnpmexec\lib\run-script.js:48:10)
+31 verbose stack     at async exec (C:\Program Files\nodejs\node_modules\npm\node_modules\libnpmexec\lib\index.js:293:10)
+31 verbose stack     at async Init.execCreate (C:\Program Files\nodejs\node_modules\npm\lib\commands\init.js:136:5)
+31 verbose stack     at async Init.exec (C:\Program Files\nodejs\node_modules\npm\lib\commands\init.js:44:14)
+31 verbose stack     at async Npm.exec (C:\Program Files\nodejs\node_modules\npm\lib\npm.js:207:9)
+32 error code 3221225786
+33 error path C:\Users\Krishna jadhav\Desktop\Git\Learning
+34 error command failed
+35 error command C:\WINDOWS\system32\cmd.exe /d /s /c create-vite
+36 verbose cwd C:\Users\Krishna jadhav\Desktop\Git\Learning
+37 verbose os Windows_NT 10.0.22621
+38 verbose node v20.17.0
+39 verbose npm  v10.8.2
+40 verbose exit 3221225786
+41 verbose code 3221225786
+42 error A complete log of this run can be found in: C:\Users\Krishna jadhav\Desktop\Git\Learning\%LOCALAPPDATA%\npm-cache\_logs\2025-09-23T17_23_16_646Z-debug-0.log

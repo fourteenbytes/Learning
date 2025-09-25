@@ -1,0 +1,29 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.17.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Krishna jadhav\Desktop\Git\Learning\.npmrc
+5 silly config load:file:C:\Users\Krishna jadhav\.npmrc
+6 silly config load:file:C:\Users\Krishna jadhav\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm create vite@latest
+8 verbose argv "create" "vite@latest"
+9 verbose logfile logs-max:10 dir:C:\Users\Krishna jadhav\Desktop\Git\Learning\%LOCALAPPDATA%\npm-cache\_logs\2025-09-25T17_09_45_187Z-
+10 verbose logfile C:\Users\Krishna jadhav\Desktop\Git\Learning\%LOCALAPPDATA%\npm-cache\_logs\2025-09-25T17_09_45_187Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+14 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+15 http fetch GET 200 https://registry.npmjs.org/npm 462ms
+16 http fetch GET 200 https://registry.npmjs.org/create-vite 350ms (cache revalidated)
+17 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+18 verbose cwd C:\Users\Krishna jadhav\Desktop\Git\Learning
+19 verbose os Windows_NT 10.0.22621
+20 verbose node v20.17.0
+21 verbose npm  v10.8.2
+22 notice
+22 notice New [31mmajor[39m version of npm available! [31m10.8.2[39m -> [34m11.6.1[39m
+22 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.6.1[39m
+22 notice To update run: [4mnpm install -g npm@11.6.1[24m
+22 notice  { force: true, [Symbol(proc-log.meta)]: true }
+23 verbose exit 0
+24 info ok
