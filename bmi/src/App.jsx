@@ -13,6 +13,8 @@ function App() {
 
   //Logic
   let calcBmi = (e)=>{
+
+    e.preventDefault();
     if(weight===0 || height===0){
       alert('Please Enter A Valid Weight and Height')
     }
