@@ -12,8 +12,30 @@ function App() {
 
 
   //Logic
-  
+  let calcBmi = (e)=>{
+    if(weight===0 || height===0){
+      alert('Please Enter A Valid Weight and Height')
+    }
+    else{
+      let bmi = (weight/(height*height))*703;
+      setBmi(bmi.toFixed(1))
 
+      if(bmi<25){
+        setMessage('Youre Under Weight');
+      }else if(bmi>=25 && bmi <30){
+        setMessage('You are a healthy weight')
+      }
+      else{
+        setMessage('You are overwight')
+      }
+
+    }
+
+  }
+
+let reload = () => {
+    window.location.reload(); 
+}
 
 
 
@@ -26,7 +48,7 @@ function App() {
 
           <h1>BMI Calculator</h1>
 
-          <form>
+          <form onSubmit={calcBmi}>
 
             <div>
               <label>
