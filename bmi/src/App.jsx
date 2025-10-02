@@ -19,7 +19,7 @@ function App() {
       alert('Please Enter A Valid Weight and Height')
     }
     else{
-      let bmi = (weight/(height*height))*703;
+      let bmi = (weight/(height*height)*703);
       setBmi(bmi.toFixed(1))
 
       if(bmi<25){
@@ -50,41 +50,31 @@ let reload = () => {
 
           <h1>BMI Calculator</h1>
 
-          <form onSubmit={calcBmi}>
+          <form id='form1' onSubmit={calcBmi}>
 
-            <div>
-              <label>
-                Weight (ibs)
-              </label>
+            <div id='weight'>
+              <label>Weight (ibs)</label>
               <input 
-
               type="text" 
               placeholder='Enter Weight value' 
               value={weight} 
               onChange={(e) => setWeight(e.target.value)}
-              
               />
             </div>
 
-            <div>
+            <div id='height'>
               <label>Height (in)</label>
               <input 
-
               type="text" 
               placeholder='Enter Height value' 
               value={height}
               onChange={(e) => setHeight(e.target.value)}
-
-              
               />
             </div>
 
-            <div>
+            <div className='center'>
               <button className='btn' type='submit'>Submit</button>
               <button className='btn btn-outline' onClick={reload} type='submit'>Reload</button>
-            </div>
-
-            <div className='center'>
               <h3>Your BMI is : {bmi}</h3>
               <p>{message}</p>
             </div>
